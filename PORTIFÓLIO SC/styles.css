@@ -1,0 +1,250 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #c9d1d9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Fundo com efeito */
+.background {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: radial-gradient(circle at top left, #001f3f, #000814 70%);
+  z-index: -2;
+}
+
+.background::before {
+  content: "</>";
+  position: absolute;
+  font-size: 10rem;
+  color: rgba(0, 150, 255, 0.08);
+  top: 10%;
+  left: 10%;
+  transform: rotate(-20deg);
+}
+
+.background::after {
+  content: "{ }";
+  position: absolute;
+  font-size: 12rem;
+  color: rgba(0, 255, 200, 0.08);
+  bottom: 15%;
+  right: 12%;
+  transform: rotate(15deg);
+}
+
+.container {
+  display: flex;
+  max-width: 1400px;
+  width: 95%;
+  gap: 20px;
+  z-index: 1;
+}
+
+/* Sidebar */
+.sidebar img {/* Imagens de Sara Programando lado a lado */
+.intro img {
+  display: inline-block; /* Coloca lado a lado */
+  width: 45%; /* Ajuste o tamanho como preferir */
+  margin-right: 5px; /* Espaço entre as imagens */
+  vertical-align: middle; /* Alinha verticalmente */
+}
+
+.intro img:last-of-type {
+  margin-right: 0; /* Remove margem da última imagem */
+}
+
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #00aaff;
+  margin-bottom: 15px;
+  box-shadow: 0 0 12px rgba(0, 170, 255, 0.6);
+}
+
+.main-content img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 20px 0;
+  border: 3px solid #ff0077;
+  box-shadow: 0 0 15px rgba(255, 0, 119, 0.5);
+}
+
+.illustration img {
+  max-width: 250px;
+  border-radius: 20px;
+  border: 3px solid #00ffcc;
+  box-shadow: 0 0 15px rgba(0, 255, 204, 0.5);
+}
+
+.sidebar h2 {
+  margin: 10px 0 5px;
+  font-size: 1.4rem;
+  color: #00aaff;
+}
+
+.sidebar p {
+  margin: 5px 0;
+  font-size: 0.9rem;
+  color: #ffffff;
+}
+
+.sidebar .btn {
+  background-color: #1c5e80;
+  border: none;
+  padding: 8px 14px;
+  margin: 10px 0;
+  border-radius: 20px;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.3s;
+}
+
+.sidebar .btn:hover {
+  background-color: #0077cc;
+}
+
+.sidebar .followers {
+  font-size: 0.85rem;
+  margin-top: 10px;
+  color: #ffffff;
+}
+
+/* Botões */
+.btn {
+  display: inline-block;
+  padding: 8px 15px;
+  border-radius: 6px;
+  margin: 5px 3px;
+  text-decoration: none;
+  font-size: 0.9em;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover { opacity: 0.8; }
+.red { background: #e63946; color: #fff; }
+.green { background: #2a9d8f; color: #fff; }
+.blue { background: #0077b6; color: #fff; }
+
+/* Conteúdo principal */
+.main-content {
+  flex: 2;
+  background: rgba(22, 27, 34, 0.9);
+  padding: 20px;
+  border-radius: 10px;
+  backdrop-filter: blur(6px);
+}
+
+.intro h1 {
+  font-size: 1.8em;
+  margin-bottom: 10px;
+}
+
+.intro p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.skills, .tools {
+  margin-top: 25px;
+}
+
+.skills h2, .tools h2 {
+  margin-bottom: 10px;
+  color: #58a6ff;
+}
+
+/* Tags */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  background: #21262d;
+  color: #58a6ff;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85em;
+}
+
+/* Ilustração */
+.illustration {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* --- Abas --- */
+.tabs {
+  margin-top: 20px;
+}
+
+.tab-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.tab-btn {
+  background: #21262d;
+  border: none;
+  padding: 10px 20px;
+  color: #58a6ff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.tab-btn.active {
+  background: #58a6ff;
+  color: #fff;
+}
+
+.tab-content {
+  display: none;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+.examples-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.examples-list li {
+  margin: 8px 0;
+  padding-left: 20px;
+  position: relative;
+  color: #c9d1d9;
+}
+
+.examples-list li::before {
+  content: "➤";
+  position: absolute;
+  left: 0;
+  color: #58a6ff;
+}
+
